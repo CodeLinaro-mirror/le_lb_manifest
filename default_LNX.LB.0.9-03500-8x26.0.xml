@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/quic/le" name="caf-le" review="null"/>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="LNX.LB.0.9"/>
+  <project name="device/qcom/common"/>
+  <project name="framework/system/dlog" path="dlog"/>
+  <project name="kernel/lk" path="bootable/bootloader/lk"/>
+  <project name="kernel/msm" path="kernel" revision="refs/heads/tizen_0.1"/>
+  <project name="quic/le/mdm/reboot-daemon" path="reboot-daemon"/>
+  <project name="quic/le/oe/conf" path="oe-core/build/conf"/>
+  <project name="quic/le/oe/recipes" path="oe-core/meta-msm"/>
+  <project name="openembedded/bitbake" path="oe-core/bitbake" remote="caf-le" revision="adc041fd9e3def29cdf9c1ae4849c5383bac46e5"/>
+  <project name="openembedded/openembedded-core" path="oe-core" remote="caf-le" revision="746e8ffa66850bf9050cd6baf94eb76c492eb535"/>
+  <project name="platform/external/hostap" path="external/hostap"/>
+  <project name="platform/external/yaffs2" path="external/yaffs2"/>
+  <project name="platform/frameworks/base" path="base"/>
+  <project name="platform/hardware/libhardware" path="hardware/libhardware"/>
+  <project name="platform/hardware/qcom/camera" path="camera-hal"/>
+  <project name="platform/hardware/qcom/gps" path="hardware/qcom/gps"/>
+  <project name="platform/hardware/qcom/media" path="mm-video-oss"/>
+  <project name="platform/system/core" path="system/core"/>
+  <project name="platform/vendor/qcom-opensource/kernel-tests/mm-audio" path="qcom-opensource/mm-audio"/>
+  <project name="platform/vendor/qcom-opensource/kernel/kernel-tests" path="qcom-opensource/kernel/kernel-tests"/>
+  <project name="platform/vendor/qcom-opensource/time-services" path="qcom-opensource/time-services"/>
+  <project name="platform/vendor/qcom-opensource/wlan/prima" path="qcom-opensource/wlan/prima"/>
+</manifest>
